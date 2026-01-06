@@ -1,0 +1,28 @@
+{
+  "servers": {
+    "greeting": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "greetings.py"
+      ]
+    },
+    "calculator": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "calculator.py"
+      ]
+    },
+      "flights": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "flights_server.py"
+      ]
+    }
+  }
+}
