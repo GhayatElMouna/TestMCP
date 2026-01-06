@@ -9,12 +9,8 @@
       ]
     },
     "calculator": {
-      "type": "stdio",
-      "command": "uv",
-      "args": [
-        "run",
-        "calculator.py"
-      ]
+      "type": "http",
+      "url":"https://injured-indigo-dinosaur.fastmcp.app/mcp"
     },
       "flights": {
       "type": "stdio",
